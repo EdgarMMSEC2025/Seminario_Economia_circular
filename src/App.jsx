@@ -116,10 +116,13 @@ const Hero = () => {
           </span>
         </FadeIn>
         
-        <FadeIn delay={100}>
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-            Seminario Avanzado     <span className="text-[#38BDF8] drop-shadow-md">Economía Circular</span>
-          </h1>
+       <FadeIn delay={100}>
+       <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
+        Seminario Avanzado
+       <span className="block text-[#38BDF8] drop-shadow-md md:whitespace-nowrap">
+      Economía Circular
+         </span>
+         </h1>
         </FadeIn>
         
         <FadeIn delay={200}>
