@@ -97,13 +97,11 @@ const Navbar = () => {
 
 const Hero = () => {
   return (
-    <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-screen flex items-center">
-      <div className="absolute inset-0 z-0 bg-slate-900">
-        <div className="absolute inset-0 bg-gradient-to-br from-[#1D4ED8]/80 to-[#0B6A35]/90 z-10 mix-blend-multiply"></div>
-        <div className="absolute inset-0 w-full h-full bg-[url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')] bg-cover bg-center opacity-40"></div>
-      </div>
+    <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-screen flex items-center bg-slate-950">
+      {/* Fondo limpio en degradado institucional oscuro (sin foto de botes) */}
+      <div className="absolute inset-0 z-0 bg-gradient-to-br from-slate-950 via-[#0f294a] to-[#073b1e]"></div>
 
-      {/* Círculo PNG como fondo decorativo centrado */}
+      {/* Círculo PNG centrado con mayor intensidad */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-[5] flex items-center justify-center"
@@ -111,10 +109,16 @@ const Hero = () => {
         <img
           src="/circulo-economia-circular.png"
           alt=""
-          className="w-[340px] sm:w-[500px] md:w-[640px] lg:w-[740px] max-w-none opacity-25 md:opacity-30 object-contain select-none"
+          className="w-[360px] sm:w-[520px] md:w-[660px] lg:w-[760px] max-w-none opacity-40 md:opacity-45 object-contain select-none drop-shadow-[0_0_40px_rgba(56,189,248,0.2)]"
           onError={(e) => { e.target.style.display = 'none'; }}
         />
       </div>
+
+      {/* Velo radial suave para que los títulos destaquen sin apagar el aro del círculo */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-[10] bg-[radial-gradient(circle_at_center,rgba(2,6,23,0.48)_0%,rgba(2,6,23,0.25)_55%,rgba(2,6,23,0.65)_100%)]"
+      ></div>
       
       <div className="absolute top-0 left-0 w-full bg-[#38BDF8] text-slate-900 text-center py-2 font-bold text-sm z-40 animate-pulse">
         🔥 INSCRIPCIONES ABIERTAS ¡ESTE NO SOLO ES UN SEMINARIO DE TITULACIÓN, ES LA CLAVE PARA TU DESARROLLO PROFESIONAL! 🔥
@@ -123,47 +127,47 @@ const Hero = () => {
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <FadeIn>
           <img src="/U1S1L.png" alt="Logo Seminario Economía Circular" className="mx-auto h-32 md:h-40 w-auto mb-6 object-contain drop-shadow-2xl bg-white/90 rounded-3xl p-3 shadow-lg border border-white/20" onError={(e) => { e.target.style.display = 'none'; }} />
-          <span className="inline-block py-1 px-3 rounded-full bg-white/20 text-white backdrop-blur-sm border border-white/30 text-sm font-semibold tracking-wider mb-6">
+          <span className="inline-block py-1 px-3 rounded-full bg-slate-900/60 text-white backdrop-blur-md border border-white/30 text-sm font-semibold tracking-wider mb-6">
             16 SEMANAS • 100% EN LÍNEA • OPCIÓN A TITULACIÓN
           </span>
         </FadeIn>
         
         <FadeIn delay={100}>
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-[0_4px_14px_rgba(0,0,0,0.85)]">
             Seminario Avanzado
-            <span className="block text-[#38BDF8] drop-shadow-md md:whitespace-nowrap">
+            <span className="block text-[#38BDF8] drop-shadow-[0_4px_14px_rgba(0,0,0,0.9)] md:whitespace-nowrap">
               Economía Circular
             </span>
           </h1>
         </FadeIn>
         
         <FadeIn delay={200}>
-          <p className="mt-4 text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto font-light mb-10 drop-shadow">
+          <p className="mt-4 text-xl md:text-2xl text-blue-50 max-w-3xl mx-auto font-normal mb-10 drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)]">
             Gestión de Proyectos orientados a implementar modelos de economía circular en las organizaciones.
           </p>
         </FadeIn>
         
         <FadeIn delay={300} className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button variant="primary" href="#enroll" className="text-lg">Inicia tu proceso ahora</Button>
-          <Button variant="secondary" href="#timeline" className="text-lg bg-white/10 text-white border-white/30 hover:bg-white hover:text-[#1D4ED8]">Ver Temario Completo</Button>
+          <Button variant="secondary" href="#timeline" className="text-lg bg-slate-900/60 backdrop-blur-md text-white border-white/40 hover:bg-white hover:text-[#1D4ED8]">Ver Temario Completo</Button>
         </FadeIn>
 
-        <FadeIn delay={400} className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto border-t border-white/20 pt-8">
+        <FadeIn delay={400} className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto border-t border-white/25 pt-8">
           <div className="text-center">
-            <div className="text-3xl font-bold text-white">16</div>
+            <div className="text-3xl font-bold text-white drop-shadow">16</div>
             <div className="text-sm text-blue-200 mt-1">Semanas de duración</div>
           </div>
         
           <div className="text-center">
-            <div className="text-xl md:text-2xl font-bold text-[#38BDF8] whitespace-nowrap">01 Mar / 08 Mar</div>
+            <div className="text-xl md:text-2xl font-bold text-[#38BDF8] whitespace-nowrap drop-shadow">01 Mar / 08 Mar</div>
             <div className="text-sm text-blue-200 mt-1">Fechas de inicio</div>
           </div>
           <div className="text-center">
-            <div className="text-3xl font-bold text-white">2</div>
+            <div className="text-3xl font-bold text-white drop-shadow">2</div>
             <div className="text-sm text-blue-200 mt-1">Grupos disponibles</div>
           </div>
           <div className="text-center relative">
-            <div className="text-3xl font-bold text-yellow-400 flex justify-center items-center gap-1">
+            <div className="text-3xl font-bold text-yellow-400 flex justify-center items-center gap-1 drop-shadow">
               <div className="w-3 h-3 bg-yellow-400 rounded-full animate-ping absolute top-2 right-6"></div>
               60
             </div>
