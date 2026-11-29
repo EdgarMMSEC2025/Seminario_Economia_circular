@@ -149,7 +149,7 @@ const Hero = () => {
         
         <FadeIn delay={300} className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button variant="primary" href="#enroll" className="text-lg">Inicia tu proceso ahora</Button>
-          <Button variant="secondary" href="#timeline" className="text-lg bg-slate-900/60 backdrop-blur-md text-[#34D399] border-emerald-400/50 hover:bg-white hover:text-[#047857]">Ver Temario Completo</Button>
+          <Button variant="secondary" href="#timeline" className="text-lg bg-slate-900/60 backdrop-blur-md text-[#60A5FA] border-blue-400/50 hover:bg-white hover:text-[#1E3A8A]">Ver Temario Completo</Button>
         </FadeIn>
 
         <FadeIn delay={400} className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto border-t border-white/25 pt-8">
