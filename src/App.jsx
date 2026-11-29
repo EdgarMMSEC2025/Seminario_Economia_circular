@@ -102,11 +102,23 @@ const Hero = () => {
         <div className="absolute inset-0 bg-gradient-to-br from-[#1D4ED8]/80 to-[#0B6A35]/90 z-10 mix-blend-multiply"></div>
         <div className="absolute inset-0 w-full h-full bg-[url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')] bg-cover bg-center opacity-40"></div>
       </div>
+
+      {/* Círculo PNG como fondo decorativo centrado */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-[5] flex items-center justify-center"
+      >
+        <img
+          src="/circulo-economia-circular.png"
+          alt=""
+          className="w-[340px] sm:w-[500px] md:w-[640px] lg:w-[740px] max-w-none opacity-25 md:opacity-30 object-contain select-none"
+          onError={(e) => { e.target.style.display = 'none'; }}
+        />
+      </div>
       
       <div className="absolute top-0 left-0 w-full bg-[#38BDF8] text-slate-900 text-center py-2 font-bold text-sm z-40 animate-pulse">
         🔥 INSCRIPCIONES ABIERTAS ¡ESTE NO SOLO ES UN SEMINARIO DE TITULACIÓN, ES LA CLAVE PARA TU DESARROLLO PROFESIONAL! 🔥
       </div>
-      
 
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <FadeIn>
@@ -116,13 +128,13 @@ const Hero = () => {
           </span>
         </FadeIn>
         
-       <FadeIn delay={100}>
-       <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-        Seminario Avanzado
-       <span className="block text-[#38BDF8] drop-shadow-md md:whitespace-nowrap">
-      Economía Circular
-         </span>
-         </h1>
+        <FadeIn delay={100}>
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
+            Seminario Avanzado
+            <span className="block text-[#38BDF8] drop-shadow-md md:whitespace-nowrap">
+              Economía Circular
+            </span>
+          </h1>
         </FadeIn>
         
         <FadeIn delay={200}>
@@ -142,22 +154,21 @@ const Hero = () => {
             <div className="text-sm text-blue-200 mt-1">Semanas de duración</div>
           </div>
         
-<      div className="text-center">
-        <div className="text-xl md:text-2xl font-bold text-[#38BDF8] whitespace-nowrap">01 Mar / 08 Mar</div>
-         <div className="text-sm text-blue-200 mt-1">Fechas de inicio</div>
-        </div>
-        <div className="text-center">
-        <div className="text-3xl font-bold text-white">2</div>
-         <div className="text-sm text-blue-200 mt-1">Grupos disponibles</div>
-         </div>
-            <div className="text-center relative">
-          <div className="text-3xl font-bold text-yellow-400 flex justify-center items-center gap-1">
-           <div className="w-3 h-3 bg-yellow-400 rounded-full animate-ping absolute top-2 right-6"></div>
+          <div className="text-center">
+            <div className="text-xl md:text-2xl font-bold text-[#38BDF8] whitespace-nowrap">01 Mar / 08 Mar</div>
+            <div className="text-sm text-blue-200 mt-1">Fechas de inicio</div>
+          </div>
+          <div className="text-center">
+            <div className="text-3xl font-bold text-white">2</div>
+            <div className="text-sm text-blue-200 mt-1">Grupos disponibles</div>
+          </div>
+          <div className="text-center relative">
+            <div className="text-3xl font-bold text-yellow-400 flex justify-center items-center gap-1">
+              <div className="w-3 h-3 bg-yellow-400 rounded-full animate-ping absolute top-2 right-6"></div>
               60
-              </div>
+            </div>
             <div className="text-sm text-blue-200 mt-1">Lugares restantes</div>
-           </div>
-
+          </div>
         </FadeIn>
       </div>
     </section>
@@ -194,9 +205,9 @@ const MeetingAnnouncement = () => {
               <div className="flex-1 text-center sm:text-left w-full">
                 <div className="text-[#38BDF8] font-black text-2xl mb-1 uppercase tracking-wide">Enero 2027</div>
                 <div className="text-white font-medium text-lg mb-6 flex items-center justify-center sm:justify-start gap-2">
-                 <IconClock className="w-5 h-5 text-yellow-400" />
-                   Horarios y fechas por confirmar
-                   </div>
+                  <IconClock className="w-5 h-5 text-yellow-400" />
+                  Horarios y fechas por confirmar
+                </div>
                 
                 <Button
                   href="https://teams.microsoft.com/l/meetup-join/19%3a5715dc5810b245fc9b23d8349c137832%40thread.skype/1786651448650?context=%7b%22Tid%22%3a%22f94bf4d9-8097-4794-adf6-a5466ca28563%22%2c%22Oid%22%3a%22350df59f-e0a4-47ee-94e5-c247bced5f65%22%7d"
@@ -209,8 +220,8 @@ const MeetingAnnouncement = () => {
               </div>
               
               <div className="shrink-0 bg-white p-3 rounded-2xl text-center shadow-lg transform rotate-2 hover:rotate-0 transition-transform">
-                 <img src="/qr_teams_meeting.png" alt="QR Microsoft Teams" className="w-28 h-28 mx-auto object-contain" onError={(e) => { e.target.style.display = 'none'; }} />
-                 <p className="text-slate-800 text-[11px] font-black mt-2 tracking-wide">ESCANEAR PARA ENTRAR</p>
+                <img src="/qr_teams_meeting.png" alt="QR Microsoft Teams" className="w-28 h-28 mx-auto object-contain" onError={(e) => { e.target.style.display = 'none'; }} />
+                <p className="text-slate-800 text-[11px] font-black mt-2 tracking-wide">ESCANEAR PARA ENTRAR</p>
               </div>
             </div>
           </FadeIn>
@@ -218,7 +229,6 @@ const MeetingAnnouncement = () => {
           {/* Lado derecho: Video */}
           <FadeIn delay={200} className="w-full flex justify-center lg:justify-end mt-10 lg:mt-0">
             <div className="w-full max-w-[320px] max-h-[550px] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white/20 bg-black aspect-[9/16] relative group">
-
               <img src="/1.png" alt="Clausura 2" className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" />
               <div className="absolute top-4 left-4 bg-black/60 text-white px-3 py-1 rounded-full text-xs font-bold backdrop-blur-md border border-white/20 pointer-events-none">
                 Resumen del Seminario
@@ -440,10 +450,10 @@ const Facilitators = () => {
               <FadeIn key={idx} delay={idx * 100}>
                 <div className="bg-white p-6 rounded-2xl shadow-md border border-slate-100 flex items-center gap-4 hover:-translate-y-1 transition-transform">
                   <div className="w-16 h-16 rounded-full bg-blue-50 flex items-center justify-center shrink-0 overflow-hidden border-2 border-white shadow-sm relative">
-                     <img src={person.img} alt={person.name} className="w-full h-full object-cover" onError={handleImageError} />
-                     <div className="absolute inset-0 flex items-center justify-center text-[#38BDF8] bg-blue-50" style={{ display: 'none' }}>
+                    <img src={person.img} alt={person.name} className="w-full h-full object-cover" onError={handleImageError} />
+                    <div className="absolute inset-0 flex items-center justify-center text-[#38BDF8] bg-blue-50" style={{ display: 'none' }}>
                       <IconUsers className="w-8 h-8" />
-                     </div>
+                    </div>
                   </div>
                   <div>
                     <h5 className="font-bold text-slate-900">{person.name}</h5>
